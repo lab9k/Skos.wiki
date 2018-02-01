@@ -7,7 +7,7 @@
 + **get image:** docker pull \<image\>
 + **remove image:** docker rmi \<image\>
 
-+ **build container from image:** docker run -d --name="name" \<image>:\<tag\>
++ **build container from image:** docker run -d --name="name" \<image\>:\<tag\>
 + **start a container:** docker start \<container\>
 
 + **run a command in a running container:** docker exec
