@@ -4,11 +4,11 @@
 + **list images:** docker images
 + **list containers:** docker ps
 
-+ **get image:** docker pull <image>
-+ **remove image:** docker rmi <image>
++ **get image:** docker pull \<image\>
++ **remove image:** docker rmi \<image\>
 
-+ **build container from image:** docker run -d --name="name" <image>
-+ **start a container:** docker start <container>
++ **build container from image:** docker run -d --name="name" \<image>
++ **start a container:** docker start \<container\>
 
 + **run a command in a running container:** docker exec
-  + e.g. docker exec-it <container> bash (access container by attaching a bash shell)
+  + e.g. docker exec-it \<container\> bash (access container by attaching a bash shell)
