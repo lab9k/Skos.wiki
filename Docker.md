@@ -11,4 +11,4 @@
 + **start a container:** docker start \<container\>
 
 + **run a command in a running container:** docker exec
-  + e.g. docker exec-it \<container\> bash (access container by attaching a bash shell)
+  + e.g. docker exec -it \<container\> bash (access container by attaching a bash shell)
