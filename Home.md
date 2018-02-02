@@ -5,3 +5,5 @@
   + [x] installeert apache2
   + [x] installeert skosmos
   + [ ] configureert apache2 en skosmos correct
+
+(install_skosmos.sh runnen in Dockerfile werkt niet)
