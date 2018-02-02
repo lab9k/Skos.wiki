@@ -1,5 +1,7 @@
 # Docker
 
+Install docker community edition: https://docs.docker.com/install/linux/docker-ce/ubuntu/
+
 ## Docker commands: a quick overview
 + **list images:** docker images
 + **list containers:** docker ps
